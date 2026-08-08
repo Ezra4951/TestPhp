@@ -9,7 +9,7 @@
     <h1> Hello World </h1>
     <hr>
     <form action="Main.php" method="post">
-        Namse:
+        Name:
         <br>
         <input type="text" name="user">
         <br>
